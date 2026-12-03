@@ -64,7 +64,7 @@ export const pillars = [
   },
   {
     title: '24/7 comfort zones',
-    text: 'Our aim is a fully staffed place on campus where a student can go at 2 a.m. and find a person, not a locked door and a voicemail.',
+    text: 'Our aim is a fully staffed place on campus where a student can go any time and feel welcome.',
   },
 ];
 
