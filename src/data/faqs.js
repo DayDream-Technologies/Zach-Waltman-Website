@@ -3,11 +3,7 @@ import { site } from './site.js';
 export const faqs = [
   {
     q: 'Who is the foundation for?',
-    a: 'Students, first. Also the friends, teammates, families, and campus staff who are often the person a student tells. We are in the process of launching the first site at Michigan State University. Other campuses come after that one is real.',
-  },
-  {
-    q: 'Are the safe spaces open now?',
-    a: 'No. We are in the process of launching the first site at Michigan State University, and it is not open. Until a safe space is staffed, this website is here to bring awareness, support fundraising, and help us bring this mission forward. It also points to 988, Crisis Text Line, and other help that is open today. We will not advertise a room we cannot staff.',
+    a: 'Students, first. The Foundation also supports the friends, teammates, families, and campus staff who are often the first people students turn to when they are struggling. Through our collaboration with Michigan State University, we are working to strengthen access to mental health resources, explore innovative approaches to care, and empower campus communities to better support students. Our vision is to build on these efforts and advance student mental health support at colleges and universities across the country.',
   },
   {
     q: 'Is the foundation a 501(c)(3)?',
@@ -15,7 +11,7 @@ export const faqs = [
   },
   {
     q: 'Where does a donation go?',
-    a: 'Gifts support the work still ahead: awareness, fundraising, and the first site we are launching at Michigan State University. That site is meant to help a college offer immediate crisis resources, prevention education, peer support, and connections to professional care. A detailed budget will be published when the board adopts one.',
+    a: 'Gifts support the Foundation’s mission to improve access to mental health care and create more responsive and compassionate systems of student support. Contributions will advance awareness, advocacy, education, and collaborative efforts with Michigan State University to strengthen crisis response, prevention education, peer support, and connections to professional care. These efforts include exploring innovative approaches to providing immediate and accessible on-campus support, with a broader vision of improving student mental health care at colleges and universities across the country. A detailed budget will be published once adopted by the Foundation’s board.',
   },
   {
     q: 'Can my campus partner with you?',

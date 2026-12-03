@@ -34,7 +34,7 @@ export default function About() {
           <h2 className="font-display text-sm font-semibold uppercase tracking-[0.18em] text-evergreen-600">
             Mission
           </h2>
-          <p className="mt-4 text-2xl font-medium leading-snug text-evergreen-950">{site.mission} {site.now}</p>
+          <p className="mt-4 text-2xl font-medium leading-snug text-evergreen-950">{site.aboutMission}</p>
         </article>
         <article className="card bg-evergreen-800 p-8 text-cream">
           <h2 className="font-display text-sm font-semibold uppercase tracking-[0.18em] text-evergreen-200">
@@ -47,7 +47,7 @@ export default function About() {
       <section className="container-page pb-16">
         <h2 className="font-display text-3xl font-semibold text-evergreen-900">Partnerships</h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-evergreen-800">
-          This foundation is in collaboration with Michigan State University. The first site is being launched there with Counseling and Psychological Services (CAPS), the university’s counseling office. We also work with Cognition Daily, which helps students and families find local care. The goal is to expand this model from Michigan State to campuses across the country.
+          The Zach Waltman Foundation is collaborating with Michigan State University to explore innovative approaches to expanding access to mental health care and strengthening support for students. These efforts include exploring 24/7 on-campus support, enhancing coordination among existing resources, and addressing gaps in care. The Foundation also works with Cognition Daily to help students and families connect with local mental health care providers. Through these collaborations, our goal is to inform and advance approaches to student mental health care that can be adapted and implemented at college and university campuses across the country.
         </p>
       </section>
 

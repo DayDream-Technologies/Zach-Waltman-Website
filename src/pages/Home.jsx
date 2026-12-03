@@ -34,10 +34,10 @@ export default function Home() {
             <h1 className="max-w-xl font-display text-4xl font-semibold leading-[1.05] text-evergreen-950 sm:text-6xl">
               <span className="block">Immediate Support</span>
               <span className="block">Coordinated Care</span>
-              <span className="block">A Safe Place</span>
+              <span className="block">Comfort Zone</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-evergreen-800">
-              {site.mission} {site.now}
+              {site.homeIntro}
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link to="/donate" className="btn-secondary">

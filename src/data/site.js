@@ -4,10 +4,12 @@ export const site = {
   number: '84',
   mission:
     'The Zach Waltman Foundation aims to provide immediate mental health resources and coordinated care for students.',
-  now:
-    'We are in the process of launching the first site at Michigan State University. This website is currently here to bring awareness, support fundraising, and help us bring this mission forward.',
+  homeIntro:
+    'The Zach Waltman Foundation is dedicated to improving access to mental health resources and advancing a more responsive, accessible, and compassionate system of care for students. Through our collaboration with Michigan State University, we are exploring innovative approaches to providing immediate support, strengthening coordination of care, and addressing gaps in existing services. This website serves to raise awareness, support fundraising, and engage others in advancing our mission and broader vision of improving student mental health support on college and university campuses across the country.',
+  aboutMission:
+    'The Zach Waltman Foundation aims to provide immediate mental health resources and coordinated care for students. We are in the process of working with Michigan State University to expand mental health support so it is more accessible for students in crisis. This website is currently here to bring awareness, support fundraising, and help us bring this mission forward.',
   vision:
-    'The Zach Waltman Foundation intends to establish 24/7 fully staffed on-campus safe spaces for students. We aspire to create a more responsive and compassionate system of providing care and access for students seeking mental health support. Through collaboration, advocacy, and education, we will strengthen coordination among campus services and health care providers, ensuring that every young person is seen, heard, supported, and connected to the care they need.',
+    'The Zach Waltman Foundation is committed to creating a more responsive, accessible, and compassionate system of mental health care for students. Our vision is to expand access to resources and advance innovative approaches to student support, including exploring the establishment of 24/7 staffed on-campus spaces where students can seek immediate assistance and support. Through collaboration, advocacy, and education, we will work to strengthen coordination among campus services and health care providers, address gaps in care, and foster campus environments where every young person feels seen, heard, supported, and connected to the care they need, when they need it most.',
   email: 'ZachWaltmanFoundation@gmail.com',
   phone: null,
 };
@@ -61,7 +63,7 @@ export const pillars = [
     text: 'Campus counseling, health services, and outside providers too often work in separate lanes. We want them talking to each other so a student is not handed off and lost.',
   },
   {
-    title: '24/7 safe spaces',
+    title: '24/7 comfort zones',
     text: 'Our aim is a fully staffed place on campus where a student can go at 2 a.m. and find a person, not a locked door and a voicemail.',
   },
 ];
@@ -105,7 +107,7 @@ export const careSteps = [
     text: 'In person, by phone, or by text. The first response is a person, the same hour.',
   },
   {
-    title: 'A safe space receives them',
+    title: 'A comfort zone receives them',
     text: 'Somewhere on campus that is staffed, calm, and open overnight, not only during business hours.',
   },
   {
@@ -139,7 +141,7 @@ export const boardSeats = [
 
 export const designations = [
   { id: 'where_needed', label: 'Where it is needed most' },
-  { id: 'safe_spaces', label: 'On-campus safe spaces' },
+  { id: 'safe_spaces', label: 'On-campus comfort zones' },
   { id: 'education', label: 'Education and training' },
   { id: 'peer_support', label: 'Peer support' },
 ];
@@ -148,7 +150,7 @@ export const giftImpacts = [
   { cents: 2500, text: 'Helps print and share crisis-resource cards for a residence hall. Illustrative only.' },
   { cents: 5000, text: 'Contributes to a training session for peer supporters. Illustrative only.' },
   { cents: 10000, text: 'Supports a campus conversation on coordinated care. Illustrative only.' },
-  { cents: 25000, text: 'Moves a safe-space pilot closer to overnight staffing. Illustrative only.' },
+  { cents: 25000, text: 'Moves a comfort-zone pilot closer to overnight staffing. Illustrative only.' },
 ];
 
 export function impactForAmount(cents) {
